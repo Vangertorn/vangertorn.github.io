@@ -175,7 +175,8 @@
   }
   root.appendChild(card);
   var open = el("a", T.open, "open");
-  open.href = "intent://task/" + payload + "#Intent;scheme=bunday;end";
+  open.href = "intent://task/" + payload + "#Intent;scheme=bunday;S.browser_fallback_url=" +
+    encodeURIComponent("https://play.google.com/store/apps/details?id=com.yankin.bunday") + ";end";
   root.appendChild(open);
   root.appendChild(el("p", T.hint, "hint"));
 })();
